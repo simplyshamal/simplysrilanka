@@ -26,7 +26,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'TouristAttraction',
 <Base lang={lang} path={`places/${id}`} title={p.title} description={p.tagline} photo={id} jsonld={jsonld}>
   <article class="wrap place">
     <header>
-      <Photo id={id} eager sizes="(max-width: 1440px) 100vw, 1440px" name={`p-${id}`} />
+      <Photo id={id} eager sizes="(max-width: 760px) 70vh, (max-width: 1440px) max(100vw, 150vh), 1440px" name={`p-${id}`} />
       <div class="t"><h1>{p.title}</h1><p>{p.tagline}</p></div>
       <a class="credit" href={credit.source} rel="noopener">{d.footer.photo}: {credit.author}, {credit.license}</a>
     </header>

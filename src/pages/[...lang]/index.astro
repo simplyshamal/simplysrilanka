@@ -18,7 +18,7 @@ const jsonld = { '@context': 'https://schema.org', '@type': 'WebSite', name: SIT
 ---
 <Base lang={lang} over photo="hero" jsonld={jsonld}>
   <section class="hero">
-    <Photo id="hero" eager sizes="100vw" />
+    <Photo id="hero" eager sizes="(max-width: 760px) 80vh, max(100vw, 178vh)" />
     <div class="inner">
       <h1>{d.hero.title}</h1>
       <div class="side">
